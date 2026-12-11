@@ -21,7 +21,7 @@ func TestAddonDefaultConfiguration(t *testing.T) {
 		Prefix:                "ai-add",
 		ResourceGroup:         resourceGroup,
 		OverrideInputMappings: core.BoolPtr(true),
-		QuietMode:             true, // Suppress logs except on failure
+		QuietMode:             false, // Suppress logs except on failure
 	})
 
 	options.AddonConfig = cloudinfo.NewAddonConfigTerraform(
