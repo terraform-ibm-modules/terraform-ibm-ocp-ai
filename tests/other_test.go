@@ -46,14 +46,6 @@ func TestAddonDefaultConfiguration(t *testing.T) {
 				"secret_groups":                        []string{}, // passing empty array for secret groups as default value is creating general group and it will cause conflicts as we are using an existing SM
 			},
 		},
-		// use existing app config instance to prevent creating new ones
-		{
-			OfferingName:   "deploy-arch-ibm-app-config",
-			OfferingFlavor: "fully-configurable",
-			Inputs: map[string]interface{}{
-				"existing_app_config_crn": permanentResources["app_config_crn"],
-			},
-		},
 		// Disable target / route creation to prevent hitting quota in account
 		{
 			OfferingName:   "deploy-arch-ibm-cloud-monitoring",
